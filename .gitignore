@@ -1,0 +1,26 @@
+# Model files — too large for GitHub (upload to HuggingFace instead)
+*.gguf
+*.bin
+*.safetensors
+models/kisanmitra-clean/
+models/kisanmitra-export/
+models/kisanmitra-hf/
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# Kaggle / Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
